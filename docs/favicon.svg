@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UNITS favicon">
+  <rect width="64" height="64" rx="18" fill="#0072E3"/>
+  <path d="M19 17h8v24c0 4 2 7 5 7s5-3 5-7V17h8v25c0 8-5 14-13 14S19 50 19 42V17Z" fill="#FFFFFF"/>
+  <circle cx="48" cy="16" r="8" fill="#FFB200"/>
+</svg>

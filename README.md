@@ -87,7 +87,7 @@ If you want to use GitHub Pages instead, Vite project pages usually need a repos
 npm run build:pages
 ```
 
-That command builds `dist` with `/units-inspired-living-page/` as the base path. Publish the `dist` directory to a `gh-pages` branch. If deploying to a root custom domain, use `npm run build` instead so the base path remains `/`.
+That command builds `dist` with `/units-inspired-living-page/` as the base path. This repository publishes a checked-in `docs` directory from the `main` branch for GitHub Pages. If deploying to a root custom domain, use `npm run build` instead so the base path remains `/`.
 
 ## Custom Domain On Vercel
 

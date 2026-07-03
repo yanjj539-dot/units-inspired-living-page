@@ -31,7 +31,7 @@ GitHub Pages is optional. For this project page under `https://yanjj539-dot.gith
 npm run build:pages
 ```
 
-Then publish the generated `dist` directory to the `gh-pages` branch. For a root custom domain, use `npm run build` so the base path remains `/`.
+Then copy the generated `dist` directory into `docs` and publish GitHub Pages from `main` / `/docs`. For a root custom domain, use `npm run build` so the base path remains `/`.
 
 ## Manual Values To Fill
 
