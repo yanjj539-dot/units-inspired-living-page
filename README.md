@@ -81,16 +81,13 @@ No backend, database, auth, or serverless API is required.
 
 Vercel is the preferred deployment target for this project.
 
-If you want to use GitHub Pages instead, Vite project pages usually need a repository base path. For a repository named `your-repo`, configure Vite with:
+If you want to use GitHub Pages instead, Vite project pages usually need a repository base path. This repository uses:
 
-```ts
-export default defineConfig({
-  plugins: [react()],
-  base: "/your-repo/",
-});
+```bash
+npm run build:pages
 ```
 
-Then build and publish the `dist` directory through GitHub Actions or the Pages settings. If deploying to a custom domain at the root, the base path can remain `/`.
+That command builds `dist` with `/units-inspired-living-page/` as the base path. Publish the `dist` directory to a `gh-pages` branch. If deploying to a root custom domain, use `npm run build` instead so the base path remains `/`.
 
 ## Custom Domain On Vercel
 

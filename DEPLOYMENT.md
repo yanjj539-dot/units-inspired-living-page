@@ -25,7 +25,13 @@ Vercel can import the GitHub repository directly. The included `vercel.json` sto
 
 ## GitHub Pages
 
-GitHub Pages is optional. For a project page under `https://<user>.github.io/<repo>/`, Vite needs `base: "/<repo>/"` in `vite.config.ts` before building. For a root custom domain, keep `base` as `/`.
+GitHub Pages is optional. For this project page under `https://yanjj539-dot.github.io/units-inspired-living-page/`, use:
+
+```bash
+npm run build:pages
+```
+
+Then publish the generated `dist` directory to the `gh-pages` branch. For a root custom domain, use `npm run build` so the base path remains `/`.
 
 ## Manual Values To Fill
 
