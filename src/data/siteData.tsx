@@ -19,33 +19,23 @@ import type { ComponentType } from "react";
 
 export type IconComponent = ComponentType<{ className?: string; strokeWidth?: number }>;
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const navItems = ["Locations", "Living", "Units", "Community", "Contact"];
 
 export const images = {
-  hero:
-    "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1800&q=86",
-  heroSide:
-    "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=900&q=84",
-  athens:
-    "https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=82",
-  thessaloniki:
-    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=82",
-  patras:
-    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=82",
-  lounge:
-    "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1000&q=84",
-  security:
-    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=84",
-  support:
-    "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=84",
-  studio:
-    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=84",
-  shared:
-    "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=84",
-  premium:
-    "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1000&q=84",
-  community:
-    "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=84",
+  hero: asset("assets/hero.jpg"),
+  heroSide: asset("assets/hero-side.jpg"),
+  athens: asset("assets/athens.jpg"),
+  thessaloniki: asset("assets/thessaloniki.jpg"),
+  patras: asset("assets/patras.jpg"),
+  lounge: asset("assets/lounge.jpg"),
+  security: asset("assets/security.jpg"),
+  support: asset("assets/support.jpg"),
+  studio: asset("assets/studio.jpg"),
+  shared: asset("assets/shared.jpg"),
+  premium: asset("assets/premium.jpg"),
+  community: asset("assets/community.jpg"),
 };
 
 export const locations = [
